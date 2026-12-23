@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.pasitomanyau.twa",
-        "sha256_cert_fingerprints": ["9D:A6:83:43:DD:EC:EB:38:93:74:59:B2:EA:C9:EE:A4:9F:5C:E6:D9:7F:A7:23:79:8B:10:96:FA:DA:2E:72:1B"]
-      }
-    }]
